@@ -9,6 +9,8 @@
           src="/images/natasha.png"
           alt="Наш салон"
           class="max-w-full h-auto max-h-[800px] object-contain drop-shadow-2xl w-full lg:w-auto"
+          loading="lazy"
+          decoding="async"
         >
       </Reveal>
 
